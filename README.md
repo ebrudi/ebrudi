@@ -49,6 +49,28 @@ Web uygulamaları geliştiriyor, kurumsal sistemlerin entegrasyonu üzerinde ça
 
 ### 🌸 Öne Çıkan Projelerim
 
+![Pawmora](assets/pawmora-cover.svg)
+
+#### 🐰 Pawmora — Geliştirme Aşamasında
+Kendi evcil hayvanını özelleştirebildiğin, pastel renkli bir dünyada geçen mobil evcil hayvan simülasyonu.
+
+`Unity 6` · `C#` · `Blender` · `iOS`
+
+*🔒 Geliştirme aşamasında; oyun kaynak kodu özel depoda tutuluyor.*
+
+[Resmî web sitesi](https://pawmora-website.pages.dev/) · [Web sitesi kaynak kodu](https://github.com/ebrudi/pawmora-website)
+
+
+![Personel Yönetim Paneli](assets/personel-paneli-cover.svg)
+
+#### 🗂️ Personel Yönetim Paneli
+Personel ve görev yönetimi için geliştirdiğim; giriş, yetkilendirme, CRUD işlemleri ve otomatik testler içeren Laravel uygulaması.
+
+`Laravel` · `MySQL` · `Blade` · `PHPUnit`
+
+*🔒 Kaynak kodu şu anda özel depoda tutuluyor.*
+
+
 [![Öğrenci ve Ödev Takip Sistemi](assets/ogrenci-cover.svg)](https://github.com/ebrudi/ogrenci-takip-sistemi)
 
 #### 📚 [Öğrenci ve Ödev Takip Sistemi](https://github.com/ebrudi/ogrenci-takip-sistemi)
@@ -63,23 +85,6 @@ Laravel altyapısıyla geliştirilen web projesi.
 
 `PHP` · `Laravel`
 
-![Personel Yönetim Paneli](assets/personel-paneli-cover.svg)
-
-#### 🗂️ Personel Yönetim Paneli
-Personel ve görev yönetimi için geliştirdiğim; giriş, yetkilendirme, CRUD işlemleri ve otomatik testler içeren Laravel uygulaması.
-
-`Laravel` · `MySQL` · `Blade` · `PHPUnit`
-
-*🔒 Kaynak kodu şu anda özel depoda tutuluyor.*
-
-![Pawmora](assets/pawmora-cover.svg)
-
-#### 🐰 Pawmora — Geliştirme Aşamasında
-Kendi evcil hayvanını özelleştirebildiğin, pastel renkli bir dünyada geçen mobil evcil hayvan simülasyonu.
-
-`Unity 6` · `C#` · `Blender` · `iOS`
-
-*🔒 Proje geliştiriliyor; kaynak kodu özel depoda tutuluyor.*
 
 ---
 
