@@ -1,103 +1,117 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F6B6D2,50:F9DCE9,100:FFF1F7&height=190&section=header&text=Ebru%20Din%C3%A7&fontSize=48&fontColor=75445D&fontAlignY=38&desc=Yaz%C4%B1l%C4%B1m%20Geli%C5%9Ftirici%20%7C%20Entegrasyon%20Uzman%C4%B1&descAlignY=60&descSize=16" width="100%" alt="Ebru Dinç - yazılım geliştirici ve entegrasyon uzmanı"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F6B6D2,50:F9DCE9,100:FFF1F7&height=190&section=header&text=Ebru%20Din%C3%A7&fontSize=48&fontColor=75445D&fontAlignY=38&desc=Integration%20Specialist%20%7C%20Software%20Developer&descAlignY=60&descSize=16" width="100%" alt="Ebru Dinç — Integration Specialist and Software Developer"/>
 
-### 🌷 Merhaba, ben Ebru!
+### Merhaba, ben Ebru! 👋
 
-**Yazılım Geliştirici • Entegrasyon Uzmanı • Üretmeyi Seven Bir Geliştirici**
+**Entegrasyon Uzmanı · Yazılım Geliştirici**
 
-Web uygulamaları geliştiriyor, kurumsal sistemlerin entegrasyonu üzerinde çalışıyor ve yeni teknolojiler öğreniyorum.
+Kurumsal sistemlerin birbiriyle güvenilir şekilde konuşmasını sağlayan entegrasyon çözümleri ve web uygulamaları geliştiriyorum.
 
-[![GitHub](https://img.shields.io/badge/GitHub-ebrudi-F4BDD2?style=flat-square&logo=github&logoColor=553448)](https://github.com/ebrudi)
-![Profil Ziyaretleri](https://komarev.com/ghpvc/?username=ebrudi&label=Profil%20Ziyaretleri&color=efadcb&style=flat-square)
+[![GitHub](https://img.shields.io/badge/GitHub-ebrudi-75445D?style=flat-square&logo=github&logoColor=white)](https://github.com/ebrudi)
+[![Profile Views](https://komarev.com/ghpvc/?username=ebrudi&label=Profile%20Views&color=efadcb&style=flat-square)](https://github.com/ebrudi)
 
 </div>
 
 ---
 
-### ✨ Hakkımda
+## About me
 
-- 🎓 **Bilgisayar Programcılığı** mezunuyum.
-- 🔗 **Entegrasyon uzmanı** olarak veri eşleme, sistemler arası veri akışı ve kurumsal entegrasyon süreçleriyle ilgileniyorum.
-- 💻 **Backend geliştirme**, veritabanları ve yazılım mimarisi üzerine çalışıyorum.
-- 🐰 **Pawmora** adlı, Unity ve Blender kullandığım mobil evcil hayvan simülasyonunu geliştiriyorum.
-- 🎯 Uzun vadeli hedefim teknik deneyimimi geliştirerek **BT yönetimi** alanında ilerlemek.
-- 📍 **İstanbul'da yaşıyorum.**
+- 🎓 Computer Programming graduate.
+- 🔗 Working in enterprise integration, data mapping and system-to-system communication.
+- 💻 Interested in backend engineering, API design, databases and maintainable software architecture.
+- 🧩 I enjoy turning complex workflows into understandable, testable solutions.
+- 🚀 Building projects that combine practical engineering with thoughtful user experience.
+- 🎯 Long-term interest in technical leadership and IT management.
 
-### 🛠️ Kullandığım Teknolojiler
+## Core technologies
 
-**Web ve Backend**
+**Backend & Integration**
 
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
+**Frontend, data & infrastructure**
+
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-
-**Veritabanı ve Araçlar**
-
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Creative development**
+
 ![Unity](https://img.shields.io/badge/Unity-222222?style=flat-square&logo=unity&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
 
 ---
 
-### 🌸 Öne Çıkan Projelerim
+## Featured projects
 
-![Pawmora](assets/pawmora-cover.svg)
+### 1. IntegrationHub — Enterprise Integration Platform
 
-#### 🐰 Pawmora — Geliştirme Aşamasında
-Kendi evcil hayvanını özelleştirebildiğin, pastel renkli bir dünyada geçen mobil evcil hayvan simülasyonu.
+[![IntegrationHub](https://img.shields.io/badge/Explore-IntegrationHub-2F6FEB?style=for-the-badge&logo=github)](https://github.com/ebrudi/integration-hub)
 
-`Unity 6` · `C#` · `Blender` · `iOS`
+A public beta project exploring reliable B2B integration patterns with **.NET 10, Angular, PostgreSQL and RabbitMQ**.
 
-*🔒 Geliştirme aşamasında; oyun kaynak kodu özel depoda tutuluyor.*
+- Visual workflow design and execution
+- Data mapping and schema validation
+- Transactional outbox, retries and dead-letter handling
+- HTTP, SOAP, FTP and SFTP test integrations
+- Synthetic services, documentation and automated tests
 
-[Resmî web sitesi](https://pawmora-website.pages.dev/) · [Web sitesi kaynak kodu](https://github.com/ebrudi/pawmora-website)
+C# · ASP.NET Core · Angular · PostgreSQL · RabbitMQ · Docker
 
+<sub>Beta / evaluation release. Production-readiness limitations and outstanding verification items are documented in the repository.</sub>
 
-![Personel Yönetim Paneli](assets/personel-paneli-cover.svg)
+### 2. Student & Assignment Tracking System
 
-#### 🗂️ Personel Yönetim Paneli
-Personel ve görev yönetimi için geliştirdiğim; giriş, yetkilendirme, CRUD işlemleri ve otomatik testler içeren Laravel uygulaması.
+[**View repository →**](https://github.com/ebrudi/ogrenci-takip-sistemi)
 
-`Laravel` · `MySQL` · `Blade` · `PHPUnit`
+A web application for student, assignment and exam workflows, with role-based access, validation and a structured backend.
 
-*🔒 Kaynak kodu şu anda özel depoda tutuluyor.*
+Python · FastAPI · SQLAlchemy · Tailwind CSS
 
+### 3. Pawmora — Mobile Pet Simulation
 
-[![Öğrenci ve Ödev Takip Sistemi](assets/ogrenci-cover.svg)](https://github.com/ebrudi/ogrenci-takip-sistemi)
+[**Visit project website →**](https://pawmora-website.pages.dev/) · [Website source](https://github.com/ebrudi/pawmora-website)
 
-#### 📚 [Öğrenci ve Ödev Takip Sistemi](https://github.com/ebrudi/ogrenci-takip-sistemi)
-Öğrenci takibi, ödev ve sınav süreçleri için geliştirilen; rol tabanlı yetkilendirme, veri doğrulama ve güvenlik özellikleri içeren web uygulaması.
+A cozy mobile pet-life simulation in development, focused on character customization, a pastel 3D world and a polished mobile experience.
 
-`Python` · `FastAPI` · `SQLAlchemy` · `Tailwind CSS`
+Unity 6 · C# · Blender · iOS
 
-[![Hizmet Tanıtım Sayfası](assets/hizmet-cover.svg)](https://github.com/ebrudi/hizmet-landing-page)
+### 4. Service Landing Page
 
-#### 🌐 [Hizmet Tanıtım Sayfası](https://github.com/ebrudi/hizmet-landing-page)
-Laravel altyapısıyla geliştirilen web projesi.
+[**View repository →**](https://github.com/ebrudi/hizmet-landing-page)
 
-`PHP` · `Laravel`
+A Laravel-based web project.
 
+PHP · Laravel
 
 ---
 
-### 💗 Gelişim Yolculuğum
+## What I enjoy working on
 
-Yazılım geliştirme ve kurumsal entegrasyon alanlarındaki deneyimimi yeni projelerle güçlendiriyorum. Öğrenmeyi, fikirleri çalışan uygulamalara dönüştürmeyi ve tasarım ile teknolojiyi bir araya getirmeyi seviyorum.
+- Enterprise application and API integrations
+- Data transformation, mapping and validation
+- Reliable messaging and background processing
+- Backend architecture and database-driven applications
+- Developer tooling, automation and software quality
 
 <div align="center">
 
-**🌷 Ziyaretin için teşekkürler!**
+**Thanks for visiting!** 🌷
 
-*Öğrenmeye, geliştirmeye ve üretmeye devam.*
+*Learning continuously. Building thoughtfully. Improving every day.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF1F7,50:F9DCE9,100:F6B6D2&height=90&section=footer" width="100%" alt="Pastel pembe alt bant"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF1F7,50:F9DCE9,100:F6B6D2&height=90&section=footer" width="100%" alt="Pastel pink footer"/>
 
 </div>
